@@ -198,6 +198,7 @@ function handleToolCall(name, args = {}) {
       motionRules: rules.motionRules,
       uxChecklist: rules.uxChecklist,
       deepRules: rules.deepRules,
+      dashboardRules: rules.dashboardRules,
     };
     return { content: [{ type: "text", text: JSON.stringify(payload, null, 2) }] };
   }

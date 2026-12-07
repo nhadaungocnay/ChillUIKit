@@ -130,5 +130,12 @@
       "Lazy-load heavy views (FlowCanvas, GanttChart, Studio) with React.lazy + Suspense.",
       "Avoid continuous infinite animations on data-heavy tables or dashboards."
     ]
-  }
+  },
+  "dashboardRules": [
+    "Honest KPIs: show a concise delta + 1-word baseline (e.g. 'vs last mo') and put explanations in a Tooltip; never show alarming red '-100%' on tiny baselines (show muted 'was 1' instead).",
+    "Color discipline: use accent/warning colors only where action is needed; cap multi-series charts at 6 series max and group the rest into 'Other'.",
+    "Clean axes & shapes: use round axis ticks (0, 1k, 2k); prefer bullet/target bars over radial gauges and bar steps over distorted funnel trapezoids.",
+    "Actionable flags: flag anomalies directly on the data row/point with an inline action instead of repeating KPIs in a separate insight card.",
+    "Visual QA: verify responsive layout at Desktop/Tablet/Mobile widths, trim redundant copy, and avoid sideways-scrolling tabs on mobile."
+  ]
 }
